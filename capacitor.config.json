@@ -1,0 +1,9 @@
+{
+  "appId": "com.udstracking.gps",
+  "appName": "UDS GPS",
+  "webDir": "www",
+  "server": {
+    "url": "https://uds-gps-api.mokanadileepkumar0.workers.dev/",
+    "cleartext": false
+  }
+}
