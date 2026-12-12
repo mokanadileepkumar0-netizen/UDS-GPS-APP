@@ -31,7 +31,9 @@ jobs:
       - name: Build Android APK
         run: |
           npm install --legacy-peer-deps @capacitor/android@7.6.11
+          npm install --no-save @capacitor/assets
           npx cap add android
+          npx capacitor-assets generate --android
           npx cap sync android
           cd android
           chmod +x gradlew
